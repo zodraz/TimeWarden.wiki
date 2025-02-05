@@ -1,4 +1,3 @@
-# BambooHR
 You will need a BambooHR account. If you don't have one you can request for a trial at <a href="https://www.bamboohr.com/signup/" target="_blank">BambooHR Trial</a>.
 
 You must have the following created inside Bamboo to work with TimeWarden:
