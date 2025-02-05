@@ -1,5 +1,3 @@
-# Testing
-
 To start testing TimeWarden you will need to send a mail from PowerAutomate and use that as a trigger from Copilot Studio.
 
 Edit the *When a new email arrives (V3)*  and press Test
