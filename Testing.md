@@ -41,3 +41,7 @@ You will be asked most likely to fix your connections
 You will have to fix all connections pressing on each Connect link
 
 ![](./images/copilot_test_3.png)
+
+If pressing the Connect and Submit button doesn't work be sure to set up the correct Run only users connection on the action you are trying to fix.
+
+![](images/power_automate_test_2.png)
