@@ -10,7 +10,7 @@ You must have the following created inside JIRA to work with TimeWarden:
 
 If you are starting from scratch and don't wnat to create all data manually you can use the following tool <a href="http://jumble.expium.com/" target="_blank">Jumble for Jira</a> which will create test data for users, projects and issues.
 
-![Jira Dashboard](../images/jira_dashboard.png)
+![Jira Dashboard](./images/jira_dashboard.png)
 
 Some id's must be recovered from Jira to setup the environment variables:
 
