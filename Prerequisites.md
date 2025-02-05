@@ -1,5 +1,3 @@
-# Prerequisites
-
 To use TimeWarden Copilot you will need the following products:
 
 * Atlassian Jira account
