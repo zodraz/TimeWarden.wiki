@@ -1,4 +1,3 @@
-# Import Solutions
 To setup the project you will need to install 2 solutions:
 
 * Custom Connectors

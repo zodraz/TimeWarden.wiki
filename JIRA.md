@@ -1,4 +1,3 @@
-# JIRA
 You will need an Atlassian Jira account. If you don't have one you can request for a trial at <a href="https://www.atlassian.com/try/cloud/signup?bundle=jira-software&edition=free&skipBundles=true" target="_blank">Jira Trial</a>.
 
 You must have the following created inside JIRA to work with TimeWarden:
