@@ -5,10 +5,10 @@ You must have the following created inside Bamboo to work with TimeWarden:
 
 * A group of users which will have the same email and display name (name+surname) from the team of users created on the Jira project and a hire date before the sprint project start dates.
 
-![](../images/jira_user.png)
+![](./images/jira_user.png)
 
-![](../images/bamboo_user.png)
+![](./images/bamboo_user.png)
 
 * An API key which you will use for the connectors
 
-![](../images/bamboo_api_key.png)
+![](./images/bamboo_api_key.png)

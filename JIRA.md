@@ -16,20 +16,20 @@ Some id's must be recovered from Jira to setup the environment variables:
 
 * Organization Id: Can be recovered from the browser url:
 
-![](../images/jira_organization.png)
+![](./images/jira_organization.png)
 
 * Board Id: Can be recovered from the browser url:
 
-![](../images/jira_board.png)
+![](./images/jira_board.png)
 
 * Team Id: Can be recovered from the browser url:
 
-![](../images/jira_teams.png)
+![](./images/jira_teams.png)
 
 * Sprint Id: Can be recovered when hovering on the current story sprint on the left side will appear the url of that sprint:
 
-![](../images/jira_sprint.png)
+![](./images/jira_sprint.png)
 
 * JIRA API key: You can create it through the following link:  https://id.atlassian.com/manage-profile/security/api-tokens. 
 
-![](../images/jira_api_token.png)
+![](./images/jira_api_token.png)

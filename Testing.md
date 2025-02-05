@@ -4,7 +4,7 @@ To start testing TimeWarden you will need to send a mail from PowerAutomate and 
 
 Edit the *When a new email arrives (V3)*  and press Test
 
-![](../images/power_automate_test_1.png)
+![](./images/power_automate_test_1.png)
 
 Send an email from a test account you previously set up with a user account on Jira and Bamboo. It must be sent to the manager email which is the account that TimeWarden is monitoring for changes.
 
@@ -32,12 +32,12 @@ Send an email from a test account you previously set up with a user account on J
 
 After the flow is complete use the Test your Trigger funcionality on Copilot
 
-![](../images/copilot_test_1.png)
+![](./images/copilot_test_1.png)
 
 You will be asked most likely to fix your connections
 
-![](../images/copilot_test_2.png)
+![](./images/copilot_test_2.png)
 
 You will have to fix all connections pressing on each Connect link
 
-![](../images/copilot_test_3.png)
+![](./images/copilot_test_3.png)
